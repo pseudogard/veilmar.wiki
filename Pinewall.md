@@ -2,7 +2,7 @@ Pinewall was originally a military encampment, meant to serve as barrier between
 
 Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make a living selling supplies to the soliders.
 
-# Quests
+## Quests
 * Heimrock Valleybreaker wants you to collect supplies "taxes" from the residents of Frostvale.
 * Gimleal Hierdon wants you to travel to Haeleholm and deliver a gift to the elf priests.
 * Rex Vexer needs more recruits to work in the mines. Travel to Frostvale to convince strong workers to join him.
