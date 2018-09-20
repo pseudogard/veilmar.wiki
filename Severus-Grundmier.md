@@ -1,0 +1,1 @@
+Male Human, Hunter at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale).
