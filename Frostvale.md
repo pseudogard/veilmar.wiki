@@ -20,7 +20,7 @@ Most residents make a living as hunters, craftsmen, or fishermen. In recent year
 * [Darthril Skullhammer]("Male Dwarf, Blacksmith")
 * [Ormek Visengard]("Male Human, Smithhand")
 * [Yurfur Klingtig]("Male Orc, Hunter")
-* [Gosorg Klingtig]("MalEOrcChef")
+* [Gosorg Klingtig]("Male Orc, Chef")
 
 ## Major Buildings
 * [The Smoldering Undertaker]("Pub")
