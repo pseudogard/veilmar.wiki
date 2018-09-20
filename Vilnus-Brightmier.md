@@ -1,1 +1,1 @@
-Male Human, Leatherworker at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale).
+Male Human, Leatherworker at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale). Works at [The Rampant Sling](https://github.com/pseudogard/veilmar/wiki/The-Rampant-Sling "Leathershop, Frostvale").
