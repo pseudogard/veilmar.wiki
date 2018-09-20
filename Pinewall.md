@@ -3,7 +3,7 @@ Pinewall was originally a military encampment, meant to serve as barrier between
 Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make a living selling supplies to the soliders.
 
 ## Residents
-* [Heimrock Valleybreaker]("Male Dwarf, Captain")
+* [Heimrock Valleybreaker](google.com "Male Dwarf, Captain")
 * Krokk
 * Gimleal Hierdon
 * Volgi
