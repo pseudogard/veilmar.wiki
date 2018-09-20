@@ -3,7 +3,7 @@ Frostvale is a Empire village located north of Duskridge. The residents of Frost
 Most residents make a living as hunters, craftsmen, or fishermen. In recent years, though, the currents from Bloodmire Isle have turned sour, and most of the fishermen have moved elsewhere.
 
 ## Residents
-* [Graverk Hawkdust]("Male Human Brewer/Barkeep")
+* [Graverk Hawkdust]("Male Human, Brewer/Barkeep")
 * [Sven Hawkdust]("Male Human, Child")
 * [Klethi Hawkdust]("Female Human, Child")
 * [Hamphie Hawkdust]("Female Human, Clothier")
@@ -20,7 +20,7 @@ Most residents make a living as hunters, craftsmen, or fishermen. In recent year
 * [Darthril Skullhammer]("Male Dwarf, Blacksmith")
 * [Ormek Visengard]("Male Human, Smithhand")
 * [Yurfur Klingtig]("Male Orc, Hunter")
-* [Gosorg Klingtig]("Male Orc, Chef")
+* [Gosorg Klingtig]("MalEOrcChef")
 
 ## Major Buildings
 * [The Smoldering Undertaker]("Pub")
