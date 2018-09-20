@@ -1,0 +1,3 @@
+Pinewall was originally a military encampment, meant to serve as barrier between the beasts of Fjordheim and the Empire villages in the South. It serves a secondary purpose of monitoring the unpatrolled northern edge of the Duskridge, but fails to do so adequately given the lack of manpower. It became a more crucial location once the Inquisition began targeting elves, since the elf-controlled Haelerholm citadel would prove too difficult to remove. Given that the Haelerholm elves are primarily pious, it was decided that Pinewall would be sufficient to deter elven advancement south.
+
+Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make a living selling supplies to the soliders.
