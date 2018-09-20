@@ -1,1 +1,1 @@
-Female Human, Clothier at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale).
+Female Human, Clothier at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale). Kidnapped by goblin bandits residing north of the Duskridge.
