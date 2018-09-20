@@ -10,11 +10,11 @@ Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make 
 * Jordy Silvercastle
 * Yuvarra Stayanoga
 * The Crinklebrow Family:
- * Orvin Crinklebrow
- * Dona Crinklebrow
- * Crowley Crinklebrow
- * Cris Crinklebrow
- * Crum Crinklebrow
+ *  Orvin Crinklebrow
+ *  Dona Crinklebrow
+ *  Crowley Crinklebrow
+ *  Cris Crinklebrow
+ *  Crum Crinklebrow
 
 ## Quests
 * Heimrock Valleybreaker wants you to collect supplies "taxes" from the residents of Frostvale.
