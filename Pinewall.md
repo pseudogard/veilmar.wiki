@@ -3,18 +3,22 @@ Pinewall was originally a military encampment, meant to serve as barrier between
 Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make a living selling supplies to the soliders.
 
 ## Residents
-* [Heimrock Valleybreaker](google.com "Male Dwarf, Captain")
-* Krokk
-* Gimleal Hierdon
-* Volgi
-* Jordy Silvercastle
-* Yuvarra Stayanoga
-* The Crinklebrow Family:
-     * Orvin Crinklebrow
-     * Dona Crinklebrow
-     * Crowley Crinklebrow
-     * Cris Crinklebrow
-     * Crum Crinklebrow
+* [Heimrock Valleybreaker]("Male Dwarf, Captain")
+* [Krokk]("Male Orc, Garrison Cook")
+* [Gimleal Hierdon]("Male Human, Lieutenant")
+* [Ilch]("Male Orc, Child")
+* [Volgi]("Female Orc, Child")
+* [Jordy Silvercastle]("Male Human, Village Nutjob")
+* [Yuvarra Stayanoga]("Female Human, Maid")
+* [Orvin Crinklebrow]("Male Human, Farmer/Grocer")
+* [Dona Crinklebrow]("Female Human, Farmer")
+* [Crowley Crinklebrow]("Male Human, Farm Child")
+* [Cris Crinklebrow]("Female Human, Farm Child")
+* [Crum Crinklebrow]("Male Human, Farm Child")
+* [Riker Alkstein]("Male Human, Hunter")
+* [Hershel Belfrew]("Male Human, Priest")
+* [Rex Vexer]("Male Dwarf, Jeweler/Mine Boss")
+
 
 ## Quests
 * Heimrock Valleybreaker wants you to collect supplies "taxes" from the residents of Frostvale.
