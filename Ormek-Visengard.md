@@ -1,0 +1,1 @@
+Male Human, Smithhand at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale). Works at [Scoured Forge](https://github.com/pseudogard/veilmar/wiki/Scoured-Forge "Smithy, Frostvale") under the guidance of [Darthril Skullhammer](https://github.com/pseudogard/veilmar/wiki/Darthril-Skullhammer "Male Dwarf, Blacksmith").
