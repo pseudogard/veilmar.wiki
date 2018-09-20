@@ -2,6 +2,20 @@ Pinewall was originally a military encampment, meant to serve as barrier between
 
 Over time, hunters, mercenaries, and craftsmen have moved into Pinewall to make a living selling supplies to the soliders.
 
+## Residents
+* Heimrock Valleybreaker
+* Krokk
+* Gimleal Hierdon
+* Volgi
+* Jordy Silvercastle
+* Yuvarra Stayanoga
+* The Crinklebrow Family:
+** Orvin Crinklebrow
+** Dona Crinklebrow
+** Crowley Crinklebrow
+** Cris Crinklebrow
+** Crum Crinklebrow
+
 ## Quests
 * Heimrock Valleybreaker wants you to collect supplies "taxes" from the residents of Frostvale.
 * Gimleal Hierdon wants you to travel to Haeleholm and deliver a gift to the elf priests.
