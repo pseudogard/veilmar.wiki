@@ -1,0 +1,1 @@
+Female Human, Clothier at [Frostvale](https://github.com/pseudogard/veilmar/wiki/Frostvale).
